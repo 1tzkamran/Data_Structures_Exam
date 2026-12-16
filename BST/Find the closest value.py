@@ -81,7 +81,7 @@ newBST = BSTNode(None)
 for value in [70, 50, 90, 30, 60, 80, 100, 20, 40]:
     insertNode(newBST, value)
 
-print("Closest to 65:", findClosestValue(newBST, 65))   # 60 (tie 60/70 -> first found kept)
+print("Closest to 65:", findClosestValue(newBST, 65))   # 70 (tie 60/70 -> the first one found is kept)
 print("Closest to 83:", findClosestValue(newBST, 83))   # 80
 print("Closest to 37:", findClosestValue(newBST, 37))   # 40
 print("Closest to 90:", findClosestValue(newBST, 90))   # 90
